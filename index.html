@@ -249,6 +249,7 @@ document.addEventListener('keydown',e=>{
  else if(e.key==='Escape')press('C');
 });
 
+ 
 function undo(){if(hist.length){G=JSON.parse(hist.pop());expr='';$('#ov').classList.add('hide');draw()}}
 $('#undo').onclick=undo;
 $('#st').onclick=()=>{$('#sheet').innerHTML=`<div class="lbl">Stats</div>${stats()}<button class="btn" style="margin-top:14px" id="cl2">Close</button>`;$('#ov').classList.remove('hide');$('#cl2').onclick=()=>$('#ov').classList.add('hide')};
